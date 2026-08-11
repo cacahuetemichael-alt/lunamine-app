@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>LunaMine — Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="tgbar">
+      <button class="close">× <span>Cerrar</span></button>
+      <div class="brand"><div class="logo">☾</div><strong>LunaMine</strong><span class="verified">✓</span></div>
+      <button class="more">⋮</button>
+    </header>
+
+    <main id="screen"></main>
+
+    <nav class="bottom">
+      <button data-screen="home" class="active"><span>⌂</span>Inicio</button>
+      <button data-screen="miners"><span>⚡</span>Minería</button>
+      <button data-screen="wallet"><span>▣</span>Billetera</button>
+    </nav>
+  </div>
+
+  <div id="modal" class="modal hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
